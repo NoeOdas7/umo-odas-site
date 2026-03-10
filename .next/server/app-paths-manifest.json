@@ -1,7 +1,0 @@
-{
-  "/webinaires/page": "app/webinaires/page.js",
-  "/ressources/page": "app/ressources/page.js",
-  "/candidature/page": "app/candidature/page.js",
-  "/contact/page": "app/contact/page.js",
-  "/equipe/page": "app/equipe/page.js"
-}
